@@ -1,0 +1,21 @@
+# Sensitive files — NEVER commit
+config.json
+*.pem
+*.key
+id_rsa
+
+# Logs and reports — generated at runtime
+logs/
+reports/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
